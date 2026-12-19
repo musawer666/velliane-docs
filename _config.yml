@@ -19,7 +19,7 @@ lang: en
 # the form tool's address. That way the form tool can change later
 # without a theme update.
 # ---------------------------------------------------------------
-support_form_url: ""
+support_form_url: "https://form.jotform.com/263523461472052"
 
 theme: minima
 permalink: pretty
