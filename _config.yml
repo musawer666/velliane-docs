@@ -1,0 +1,46 @@
+title: Velliane documentation
+description: >-
+  Velliane is a Shopify theme for skincare and wellness brands, by
+  MM Theme Studio. Everything in this guide happens in Shopify's theme
+  editor — you don't need to touch code.
+lang: en
+
+# ---------------------------------------------------------------
+# SUPPORT FORM — the one line to change when the form is live
+#
+# Paste the real, tested support form address between the quotes,
+# for example the link Jotform gives under Publish > Share With Link.
+# The Support page reads this value: while it's empty the page says
+# plainly that the form isn't open yet, and shows no link at all, so
+# visitors never meet a broken or made-up address. The moment a real
+# address goes in here, the Support page links straight to the form.
+#
+# Keep the Support page itself as the address given to Shopify, not
+# the form tool's address. That way the form tool can change later
+# without a theme update.
+# ---------------------------------------------------------------
+support_form_url: ""
+
+theme: minima
+permalink: pretty
+
+# Header navigation, in reading order. The home page is the site title.
+header_pages:
+  - velliane-getting-started.md
+  - velliane-theme-settings.md
+  - velliane-sections.md
+  - velliane-product-collection-cart.md
+  - velliane-header-and-footer.md
+  - velliane-faq.md
+  - velliane-support.md
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
+
+# README.md is the repository readme on GitHub, not a page of the site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
