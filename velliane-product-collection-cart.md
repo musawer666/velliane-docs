@@ -79,13 +79,13 @@ The header search opens a drawer with predictive suggestions as the customer typ
 
 With **Cart type** set to Drawer, adding a product slides the cart in without leaving the page. Customers can change quantities and remove lines in place, and the drawer keeps itself honest about money: line-level and cart-level discounts show with their names, subscription choices stay attached to their lines, unit prices appear where they apply, and the subtotal is Shopify's number rather than the theme's arithmetic.
 
-The drawer also carries a discount code field, the free shipping progress bar when you've enabled it, accelerated checkout buttons, and a link to the full cart page. It closes with the close button, the overlay, or the Escape key, and focus returns to whatever opened it.
+The drawer also carries the free shipping progress bar when you've enabled it, accelerated checkout buttons, and a link to the full cart page. It closes with the close button, the overlay, or the Escape key, and focus returns to whatever opened it.
 
 ## The cart page
 
 The full cart adds what a drawer shouldn't try to hold: the order note, a summary with your own text, three editable trust points, and a suggested collection under a "Complete the ritual" heading. **Show suggestions even when the cart has items** decides whether those suggestions are a rescue for an empty cart or a standing invitation. The empty cart gets its own text rather than a shrug.
 
-Discount codes work in both carts. The drawer and the cart page each carry a code field, so a customer can apply a code before checkout, see whether it actually applied, and remove it again; automatic discounts appear on their own as soon as they qualify. A code that doesn't apply gets a clear message rather than silence, and the totals always come from Shopify, so the cart can't promise a saving checkout won't honor.
+Automatic discounts appear in both carts as soon as a cart qualifies for one, on the line it applies to and again in the summary, with the totals coming from Shopify rather than from the theme. Discount codes are entered at checkout, where Shopify handles them; the theme deliberately doesn't carry its own code field, because Shopify treats cart-level discount codes as app functionality rather than theme functionality.
 
 ## The other templates
 
