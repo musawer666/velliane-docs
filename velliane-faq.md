@@ -7,7 +7,7 @@ title: FAQ
 
 ## What size should my photos be?
 
-Upload the best version you have and let Shopify resize it. Velliane asks Shopify for several widths of every image and lets the browser pick the right one for the screen, so a large original doesn't mean a slow phone. What matters more than size is shape and consistency.
+Upload the best version you have and let Shopify resize it. For the large images that matter — hero, products, collections, and blog — Velliane asks Shopify for several widths and lets the browser pick the right one for the screen. Small thumbnails and icons don't need that treatment, so they ship at one sensible size. Either way, a large original doesn't mean a slow phone. What matters more than size is shape and consistency.
 
 | Where | Shape that works | Suggested original |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Three habits make a bigger difference than any number in that table. Keep produc
 
 ## Will the animations slow my store down?
 
-They're designed not to. Velliane's movement is CSS transitions and a small amount of JavaScript, with no animation library to download. Images below the fold load lazily, the hero image loads first, videos don't preload, and fonts swap in rather than blocking the page. The hero heading and photo are visible from the first frame, too — they move a little as they settle, but there's no delay or fade holding them back, because an entrance that hides the main content makes a fast page measure as a slow one.
+They're designed not to. Velliane's movement is CSS transitions and a small amount of JavaScript, with no animation library to download. Images below the fold load lazily, the hero image loads first, and product and review videos don't preload. An autoplay hero video is the exception: it has to start right away, so the browser loads it immediately. Fonts swap in rather than blocking the page. The hero heading and photo are visible from the first frame, too — they move a little as they settle, but there's no delay or fade holding them back, because an entrance that hides the main content makes a fast page measure as a slow one.
 
 That said, the theme is only part of your speed. The usual culprits, in order, are apps that load scripts on every page, a home page with twenty sections and forty photos, and uncompressed video in the hero. If the store feels heavy, try these before you blame the parallax:
 
