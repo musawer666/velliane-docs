@@ -18,8 +18,8 @@ You don't need to touch code to make Velliane yours. Everything in this guide ha
 | [Product, collection, and cart pages](velliane-product-collection-cart.md) | Product page blocks, filters and sorting, the cart drawer, and the other page templates |
 | [Header and footer](velliane-header-and-footer.md) | Menus, the mega menu, the mobile drawer, announcement bar, and footer blocks |
 | [FAQ](velliane-faq.md) | Photo sizes, speed, app blocks, translations, and honest answers about what Velliane doesn't do |
-| [Support](velliane-support.md) | What's included, what isn't, and how to reach MM Theme Studio |
-| [Privacy policy](velliane-privacy-policy.md) | What information MM Theme Studio collects, why, and how long it is kept |
+| [Support](velliane-support.md) | What's included, what isn't, and how to reach MM Atelier |
+| [Privacy policy](velliane-privacy-policy.md) | What information MM Atelier collects, why, and how long it is kept |
 
 ## A few things worth knowing first
 
@@ -30,6 +30,6 @@ You don't need to touch code to make Velliane yours. Everything in this guide ha
 
 ## Support
 
-If something in this guide doesn't match what you see in your editor, or the theme isn't behaving the way it should, see [Support](velliane-support.md). MM Theme Studio replies within two business days.
+If something in this guide doesn't match what you see in your editor, or the theme isn't behaving the way it should, see [Support](velliane-support.md). MM Atelier replies within two business days.
 
-*Velliane version 1.0.0, by MM Theme Studio.*
+*Velliane version 1.0.0, by MM Atelier.*
