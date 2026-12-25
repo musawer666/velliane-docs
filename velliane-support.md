@@ -5,44 +5,40 @@ title: Support
 
 # Velliane support
 
-Velliane is made and supported by MM Theme Studio. If something in the theme isn't working the way this documentation says it should, or you can't find the setting you're looking for, write to us — a person who knows the theme reads every message.
+Velliane is made and supported by MM Theme Studio. If something in the theme isn't working the way this guide describes, or you can't find a setting, write to us at **support@mmthemestudio.com**.
 
-**We reply within two business days.** Our business days are Monday to Friday. A reply means a human answer, not an automatic receipt, though you'll get one of those too so you know your message arrived.
+**We reply within two business days.** Our business days are Monday to Friday. A reply means a human has read your message and answered — not an automated acknowledgement.
 
-If customers can't add to cart or check out because of the theme, say so in the subject line. Critical problems jump the queue.
+If customers can't add to cart or check out because of the theme, say so in the subject line. Critical issues jump the queue.
 
 ## Before you write
 
 A minute here usually saves a day of back and forth:
 
-- Check the [FAQ](velliane-faq.md) first. Photo sizes, speed, app blocks, and what Velliane deliberately doesn't do are all answered there.
-- If a feature isn't appearing — filters, subscriptions, complementary products, pickup — it's usually a Shopify-side setting rather than a theme setting. The guide for that page says what the theme needs from your admin.
-- Note the page where the problem shows up, and what you'd changed just before you noticed it. A screenshot helps more than a paragraph.
+- Check the [FAQ](velliane-faq.md) first. Photo sizes, speed, app blocks, and what Velliane deliberately doesn't do are answered there.
+- If a feature isn't appearing — filters, subscriptions, complementary products, pickup — it's usually a Shopify setting rather than a theme setting. The [Getting started guide](velliane-getting-started.md) lists the ones that matter, in order.
+- Duplicate your theme and test there. If the problem happens in a fresh copy of Velliane with no custom code, that's useful to know. If it doesn't, something in your copy is the cause, and that narrows it down fast.
 
-## What's included
+## What to include
 
-- Bugs: anything in Velliane that doesn't work the way the documentation says it should. We fix these, and critical ones come first.
-- Questions about settings, sections, and how to achieve something the theme already does.
-- Help understanding why a feature isn't appearing, including the Shopify setup the theme depends on.
-- Theme updates, with release notes that explain them.
-- Accessibility and browser problems in the theme's own code.
+- Your store's myshopify.com address
+- The page where the problem happens — a link is best
+- What you expected, and what happened instead
+- A screenshot, if it's something you can see
+- Whether you've added custom code, or installed an app that touches that part of the store
 
-## What isn't included
+You don't need to write a long message. Those five things are enough for us to reproduce most problems on the first try.
 
-- Customization: new sections, layout changes beyond the settings, custom code, or making Velliane look like another theme. We'll happily point you toward a Shopify Partner or developer.
-- App integrations and app bugs. We'll check whether the theme is involved and tell you clearly; the fix for an app belongs to the app developer.
-- Code you or your developer added, including custom liquid from elsewhere.
-- Store setup that isn't the theme: products, taxes, shipping rates, domains, checkout settings, and marketing. Shopify's own support does this well.
-- Applying updates by hand to a heavily modified theme. That's developer work, and it's the main reason this guide advises against code edits.
+## What support covers
 
-Feature requests are welcome. You'll get a thank-you and an honest answer about whether one is likely, rather than a date we haven't committed to.
+We help with everything Velliane does out of the box: settings, sections, templates, and anything that behaves differently from this guide. If the theme has a bug, we fix it.
 
-## Contact us
+We don't write custom code, restyle the theme to a new design, or debug apps and code added by someone else. If that's what you need, we'll tell you plainly and point you somewhere useful rather than leave you waiting.
 
-{% if site.support_form_url and site.support_form_url != "" %}
-**[Open the Velliane support form]({{ site.support_form_url }})** — it asks for your name, email address, store URL, and a description of the problem, and you can attach a screenshot. You'll get an automatic copy by email straight away, and a human reply within two business days.
-{% else %}
-Our support form isn't open just yet — we're finishing it before Velliane goes on sale, and this page will link straight to it the moment it's live. In the meantime the [FAQ](velliane-faq.md) covers the questions we expect most, and the guides linked above describe every setting in the editor's own wording.
-{% endif %}
+## Contact
 
-Please never send your store password or login details through the form, and we'll never ask for them. If we ever need to look inside your store, we'll ask by email and use Shopify's collaborator access, which you control and can revoke at any time.
+**support@mmthemestudio.com**
+
+For what information we collect when you contact us, and how long we keep it, see our [Privacy policy](velliane-privacy-policy.md).
+
+We will never ask for your Shopify password. If anyone does, it isn't us.
