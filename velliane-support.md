@@ -5,7 +5,7 @@ title: Support
 
 # Velliane support
 
-Velliane is made and supported by MM Theme Studio. If something in the theme isn't working the way this documentation says it should, or you can't find the setting you're looking for, write to us — a person who knows the theme reads every message.
+Velliane is made and supported by MM Atelier. If something in the theme isn't working the way this documentation says it should, or you can't find the setting you're looking for, write to us — a person who knows the theme reads every message.
 
 **We reply within two business days.** Our business days are Monday to Friday. A reply means a human answer, not an automatic receipt, though you'll get one of those too so you know your message arrived.
 
