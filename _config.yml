@@ -33,7 +33,7 @@ header_pages:
   - velliane-header-and-footer.md
   - velliane-faq.md
   - velliane-support.md
-
+  - velliane-privacy-policy.md
 plugins:
   - jekyll-seo-tag
   - jekyll-relative-links
