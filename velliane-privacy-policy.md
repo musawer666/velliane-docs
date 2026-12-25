@@ -5,7 +5,7 @@ title: Privacy policy
 
 # Velliane Privacy Policy
 
-MM Theme Studio ("we") builds and supports the Velliane Shopify theme. This policy explains what information we collect and why.
+MM Atelier ("we") builds and supports the Velliane Shopify theme. This policy explains what information we collect and why.
 
 Last updated: 26 December 2026
 
@@ -43,4 +43,4 @@ You can write to sms9381154@gmail.com to see, correct or delete your information
 
 ## Contact
 
-MM Theme Studio — sms9381154@gmail.com
+MM Atelier — sms9381154@gmail.com
